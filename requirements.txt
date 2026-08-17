@@ -1,0 +1,12 @@
+opencv-python
+deepface
+tensorflow
+numpy
+pygame
+tf-keras
+Pillow
+requests
+gdown
+retina-face
+fire
+tqdm
